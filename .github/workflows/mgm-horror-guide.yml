@@ -2,8 +2,6 @@ name: MGM Presents Horror Guide
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 */6 * * *"
 
 permissions:
   contents: write
